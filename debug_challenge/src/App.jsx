@@ -26,7 +26,7 @@ function App() {
     <div style={{ padding: "20px" }}>
       <h2>Product Search & Filter</h2>
 
-      {/* Search Box */}
+      
       <input
         type="text"
         placeholder="Search products..."
@@ -35,7 +35,7 @@ function App() {
         style={{ padding: "8px", width: "200px", marginRight: "10px" }}
       />
 
-      {/* Category Filter */}
+      
       <select
         value={category}
         onChange={(e) => setCategory(e.target.value)}
@@ -47,7 +47,7 @@ function App() {
         <option>Home</option>
       </select>
 
-      {/* Product List */}
+      
       <ProductList products={filteredProducts} />
     </div>
   );
